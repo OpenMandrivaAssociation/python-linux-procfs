@@ -19,4 +19,4 @@ Abstractions to extract information from the Linux kernel /proc files.
 %files
 %{_bindir}/pflags
 %{python3_sitelib}/procfs/
-#{python3_sitelib}/python_linux_procfs-%{version}.dist-info
+%{python3_sitelib}/python_linux_procfs-%{version}.dist-info
