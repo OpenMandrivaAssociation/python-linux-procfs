@@ -1,6 +1,6 @@
 Name:		python-linux-procfs
 Version:	0.7.4
-Release:	2
+Release:	3
 License:	GPLv2
 Summary:	Linux /proc abstraction classes
 Group:		Development/Python
